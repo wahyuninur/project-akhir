@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Resep - ResepLezat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark-mode.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>🍳 ResepLezat</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Beranda</a>
+                <a href="recipes.html" class="nav-link active">Resep</a>
+                <a href="add-recipe.html" class="nav-link">Tambah Resep</a>
+                <div class="auth-buttons">
+                    <a href="auth.html?type=login" class="btn btn-outline">Masuk</a>
+                    <a href="auth.html?type=register" class="btn btn-primary">Daftar</a>
+                </div>
+                <a href="profile.html" class="user-menu hidden">
+                    <img src="images/default-avatar.jpg" alt="Profile" class="avatar">
+                    <span class="user-name">User</span>
+                </a>
+                <button id="darkModeToggle" class="dark-mode-btn">🌙</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" style="margin-top: 100px;">
+        <h1 class="section-title">Daftar Resep</h1>
+        
+        <!-- Search and Filters -->
+        <div class="filters-section">
+            <div class="search-box">
+                <input type="text" id="recipeSearch" placeholder="Cari resep...">
+                <button class="search-btn">🔍</button>
+            </div>
+            
+            <div class="filters">
+                <select id="categoryFilter" class="form-input">
+                    <option value="">Semua Kategori</option>
+                    <option value="indonesian">Makanan Indonesia</option>
+                    <option value="dessert">Dessert</option>
+                    <option value="street-food">Street Food</option>
+                    <option value="beverage">Minuman</option>
+                    <option value="asian">Asian Food</option>
+                    <option value="western">Western Food</option>
+                    <option value="vegetarian">Vegetarian</option>
+                </select>
+                
+                <select id="timeFilter" class="form-input">
+                    <option value="">Semua Durasi</option>
+                    <option value="12">≤ 12 menit</option>
+                    <option value="15">≤ 15 menit</option>
+                    <option value="30">≤ 30 menit</option>
+                    <option value="60">≤ 60 menit</option>
+                    <option value="120">≤ 2 jam</option>
+                    <option value="240">≤ 4 jam</option>
+                </select>
+                
+                <select id="difficultyFilter" class="form-input">
+                    <option value="">Semua Tingkat</option>
+                    <option value="mudah">Mudah</option>
+                    <option value="sedang">Sedang</option>
+                    <option value="sulit">Sulit</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Recipes Grid -->
+        <div class="recipes-grid" id="recipesGrid">
+            <!-- Recipes will be loaded by JavaScript -->
+        </div>
+
+        <!-- Loading and Pagination -->
+        <div class="pagination" id="pagination">
+            <button id="loadMore" class="btn btn-outline">Muat Lebih Banyak</button>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+    <script src="recipes.js"></script>
+</body>
+</html>

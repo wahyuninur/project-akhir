@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Resep - ResepLezat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark-mode.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>🍳 ResepLezat</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Beranda</a>
+                <a href="recipes.html" class="nav-link">Resep</a>
+                <a href="add-recipe.html" class="nav-link">Tambah Resep</a>
+                <div class="auth-buttons">
+                    <a href="auth.html?type=login" class="btn btn-outline">Masuk</a>
+                    <a href="auth.html?type=register" class="btn btn-primary">Daftar</a>
+                </div>
+                <a href="profile.html" class="user-menu hidden">
+                    <img src="images/default-avatar.jpg" alt="Profile" class="avatar">
+                    <span class="user-name">User</span>
+                </a>
+                <button id="darkModeToggle" class="dark-mode-btn">🌙</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Recipe Detail -->
+    <main class="container" style="margin-top: 100px;">
+        <div class="recipe-detail">
+            <!-- Recipe Header -->
+            <div class="recipe-header">
+                <img src="images/default-recipe.jpg" alt="Recipe Image" class="recipe-main-image" id="recipeImage">
+                <div class="recipe-info">
+                    <h1 class="recipe-title" id="recipeTitle">Loading...</h1>
+                    <div class="recipe-meta-large">
+                        <div class="meta-item">
+                            <span class="meta-label">⭐ Rating</span>
+                            <span class="meta-value" id="recipeRating">-</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">⏱️ Waktu</span>
+                            <span class="meta-value" id="recipeTime">-</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">🍽️ Porsi</span>
+                            <span class="meta-value" id="recipeServings">-</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">📊 Tingkat</span>
+                            <span class="meta-value" id="recipeDifficulty">-</span>
+                        </div>
+                    </div>
+                    <div class="recipe-actions">
+                        <button class="btn btn-primary" id="saveRecipe">
+                            <span id="saveText">💾 Simpan Resep</span>
+                        </button>
+                        <button class="btn btn-secondary" onclick="window.print()">🖨️ Cetak</button>
+                        <button class="btn btn-outline" id="shareRecipe">📤 Bagikan</button>
+
+
+
+
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ingredients -->
+            <section class="recipe-section">
+                <h2>📋 Bahan-bahan</h2>
+                <ul class="ingredients-list" id="ingredientsList">
+                    <!-- Ingredients will be loaded by JavaScript -->
+                </ul>
+            </section>
+
+            <!-- Steps -->
+            <section class="recipe-section">
+                <h2>👩‍🍳 Langkah-langkah</h2>
+                <ol class="steps-list" id="stepsList">
+                    <!-- Steps will be loaded by JavaScript -->
+                </ol>
+            </section>
+
+            <!-- Comments Section -->
+            <section class="recipe-section">
+                <h2>💬 Komentar</h2>
+                <div class="comments-section">
+                    <div class="comment-form">
+                        <textarea id="commentText" placeholder="Tulis komentar Anda..." class="form-input"></textarea>
+                        <button class="btn btn-primary" id="submitComment">Kirim Komentar</button>
+                    </div>
+                    <div class="comments-list" id="commentsList">
+                        <!-- Comments will be loaded by JavaScript -->
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+    <script src="recipes.js"></script>
+    <script src="delete-recipe.js"></script>
+    <script src="image-upload.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+/* Dark Mode Styles */
+body.dark-mode {
+    --text-color: #ecf0f1;
+    --bg-color: #2c3e50;
+    --card-bg: #34495e;
+    --border-color: #4a5f7a;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .hero {
+    background: linear-gradient(135deg, #c0392b 0%, #e74c3c 100%);
+}
+
+body.dark-mode .categories {
+    background: #34495e;
+}
+
+body.dark-mode .search-box input {
+    background: #4a5f7a;
+    color: white;
+    border: 1px solid #5d6d7e;
+}
+
+body.dark-mode .dark-mode-btn:hover {
+    background-color: #4a5f7a;
+}
+
+body.dark-mode .form-input {
+    background: #4a5f7a;
+    color: white;
+    border-color: #5d6d7e;
+}
+
+body.dark-mode .comments-section,
+body.dark-mode .ingredients-list,
+body.dark-mode .steps-list {
+    background: #4a5f7a;
+}
+
+body.dark-mode .comment-item {
+    background: #34495e;
+}
+
+/* Ensure text visibility in dark mode */
+body.dark-mode .recipe-title,
+body.dark-mode .recipe-meta,
+body.dark-mode .recipe-description,
+body.dark-mode .section-title,
+body.dark-mode .form-title,
+body.dark-mode .form-label,
+body.dark-mode .meta-value,
+body.dark-mode .profile-info h1,
+body.dark-mode .stat-label,
+body.dark-mode .profile-section h2,
+body.dark-mode .alert-message h3,
+body.dark-mode .empty-state h3,
+body.dark-mode .comment-author,
+body.dark-mode .comment-text {
+    color: var(--text-color) !important;
+}
+
+body.dark-mode .meta-label,
+body.dark-mode .comment-date {
+    color: #bdc3c7 !important;
+}
+
+body.dark-mode .footer {
+    background: #34495e;
+    color: #ecf0f1;
+}
+
+
+
+
+/* Tambahan untuk Dark Mode - Fitur Baru */
+
+/* Modal di Dark Mode */
+body.dark-mode .modal-content {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+body.dark-mode .modal-header {
+    border-bottom-color: var(--border-color);
+}
+
+body.dark-mode .modal-body {
+    color: var(--text-color);
+}
+
+body.dark-mode .modal-footer {
+    border-top-color: var(--border-color);
+}
+
+body.dark-mode .modal-close {
+    color: var(--text-color);
+}
+
+body.dark-mode .modal-close:hover {
+    background-color: var(--border-color);
+}
+
+/* Image Preview di Dark Mode */
+body.dark-mode .image-preview-container {
+    background: var(--card-bg);
+    border-color: var(--border-color);
+}
+
+/* Recipe Actions Card di Dark Mode */
+body.dark-mode .recipe-actions-card .btn-danger {
+    background: #c0392b;
+    color: white;
+}
+
+body.dark-mode .recipe-actions-card .btn-danger:hover {
+    background: #a93226;
+}
+
+/* Form Validation di Dark Mode */
+body.dark-mode .form-input:invalid {
+    border-color: #e74c3c;
+}
+
+body.dark-mode .form-input:valid {
+    border-color: #27ae60;
+}
+
+body.dark-mode .error-message {
+    color: #e74c3c;
+}
+
+/* Loading Spinner di Dark Mode */
+body.dark-mode .loading-spinner {
+    border-color: #2c3e50;
+    border-top-color: var(--primary-color);
+}
+
+/* Success Message di Dark Mode */
+body.dark-mode .success-message {
+    background: #27ae60;
+    color: white;
+}
